@@ -33,11 +33,6 @@ require("mini.pairs").setup()
 
 require("neogit").setup({})
 
-local qt_bin = "C:/Qt/6.11.3/mingw_64/bin"
-if vim.fn.isdirectory(qt_bin) == 1 then
-  vim.env.PATH = qt_bin .. ";" .. vim.env.PATH
-end
-
 require("cmake-tools").setup({
   cmake_build_directory = "build",
   cmake_compile_commands_options = { action = "none" },
@@ -62,7 +57,6 @@ vim.lsp.config("clangd", {
   cmd = {
     "clangd",
     "--header-insertion=never",
-    "--query-driver=C:/Qt/Tools/*/bin/*.exe,C:/Strawberry/c/bin/*.exe",
   },
 })
 
