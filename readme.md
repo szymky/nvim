@@ -26,7 +26,7 @@
 - [mason](https://github.com/mason-org/mason.nvim)
 - [mason lspconfig](https://github/mason-org/mason-lspconfig.nvim)
 - [oil](https://github.com/stevearc/oil.nvim)
-- [plenary](https://nvim-lua/plenary.nvim)
+- [plenary](https://github.com/nvim-lua/plenary.nvim)
 - [diffview](https://github.com/sindrets/diffview.nvim)
 - [neogit](https://github.com/NeogitOrg/neogit)
 - [cmake tools](https://github.com/Civitasv/cmake-tools.nvim)
