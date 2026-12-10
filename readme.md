@@ -2,14 +2,22 @@
 
 ![Showcase](./img/edit.png)
 
-## Settings
+
+## Structure
+
+- init.lua
+- lua/
+    - settings.lua
+    - plugins.lua
+    - lsp.lua
+    - keybinds.lua
+
+## [Settings](./lua/settings.lua)
 
 - Colorschmeme: `retrobox`
 - Mapleader: `<space>`
 
-
-
-## Plugins
+## [Plugins](./lua/plugins.lua)
 
 - [nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons)
 - [lualine](https://github.com/nvim-mini/mini.pairs)
@@ -24,7 +32,7 @@
 - [cmake tools](https://github.com/Civitasv/cmake-tools.nvim)
 
 
-## LSPs
+## [LSPs](./lua/lsp.lua)
 - Bash:     `bashls`,
 - C/C++:    `clangd`,
 - CSS:      `cssls`,
@@ -37,7 +45,7 @@
 - YAML:     `yamlls`,
 - CMake:    `cmake`,
 
-## Keybinds
+## [Keybinds](./lua/keybinds.lua)
 
 ### Normal Mode
 
