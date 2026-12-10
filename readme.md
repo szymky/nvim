@@ -1,4 +1,6 @@
-# Nvim Config
+# [NeoVim](https://neovim.io/) Config
+
+![Showcase](./img/edit.png)
 
 ## Settings
 
