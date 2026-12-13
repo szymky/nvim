@@ -10,7 +10,7 @@ require("mason-lspconfig").setup({
     "rust_analyzer",
     "ts_ls",
     "yamlls",
-    "cmake",
+    "neocmake",
   }
 })
 
