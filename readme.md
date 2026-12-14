@@ -43,7 +43,7 @@
 - Rust:     `rust_analyzer`,
 - TS:       `ts_ls`,
 - YAML:     `yamlls`,
-- CMake:    `cmake`,
+- CMake:    `neocmake`,
 
 ## [Keybinds](./lua/keybinds.lua)
 
