@@ -24,4 +24,5 @@ vim.opt.complete = ".,o"
 vim.o.termguicolors = true
 vim.cmd.colorscheme("retrobox")
 
-
+vim.o.list = true
+vim.o.listchars = 'space:.,trail:.'
