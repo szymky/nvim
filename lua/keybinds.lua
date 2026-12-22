@@ -13,3 +13,5 @@ vim.keymap.set("n", "<leader>ct", "<cmd>CMakeSelectLaunchTarget<CR>", { desc = "
 
 vim.keymap.set("n", "<leader>y", "+y", { desc = "Copy into the system clip board" })
 vim.keymap.set("n", "<leader>p", "+p", { desc = "Paste from the system clip board" })
+
+vim.keymap.set("n", "t", "<cmd>LspClangdSwitchSourceHeader<CR>", { desc = "Toggle header and source" })
